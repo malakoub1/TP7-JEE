@@ -1,0 +1,5 @@
+![g1](https://github.com/user-attachments/assets/ddf9ae3c-3e27-43b7-8490-9e4561af9d88)
+![g3](https://github.com/user-attachments/assets/77308e7c-72a9-445c-bb34-2b03235520b5)
+![g4](https://github.com/user-attachments/assets/561bd7ff-acf4-446d-b393-99d44ea9edba)
+![g5](https://github.com/user-attachments/assets/998570d1-f391-449b-afd2-203011f3badb)
+![g6](https://github.com/user-attachments/assets/0348581a-9af9-4317-bea1-93c25b93fb36)
